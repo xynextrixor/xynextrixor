@@ -17,6 +17,9 @@
   </tr>
 </table>
 
+<a href="https://app.buildsproof.dev/developers/anmolsingh1992" target="_blank" rel="noopener noreferrer">
+  <strong>Anmol</strong> — Verified Builder (ProofScore: 8) on BuildsProof
+</a>
 <br />
 
 <table width="100%" border="6" bordercolor="#111111" cellpadding="14" bgcolor="#FFD400">
