@@ -16,8 +16,8 @@
     </td>
   </tr>
 </table>
-<a href="https://app.buildsproof.dev/developers/anmolsingh" target="_blank" rel="noopener noreferrer">
-  <img src="https://app.buildsproof.dev/api/users/card/anmolsingh.svg?colorSet=mint-emerald&layout=portrait-right&font=classic&pattern=waves&headline=Co-Founder+%26+CEO+at+BuildsProof&company=BuildsProof&location=&role=Verified+Builder&showScore=1&showSkills=1&showVerified=1" alt="Anmol Singh — BuildsProof Card" width="520" />
+<a href="https://app.buildsproof.dev/developers/anmolsingh1992" target="_blank" rel="noopener noreferrer">
+  <img src="https://app.buildsproof.dev/api/users/card/anmolsingh1992.svg?colorSet=mint-emerald&layout=portrait-right&font=classic&pattern=circuit&headline=zxczx&company=buildsproof&location=India+&role=ghjghjghjghg&showScore=1&showSkills=1&showVerified=1" alt="Anmol — BuildsProof Card" width="520" />
 </a>
 <br />
 
