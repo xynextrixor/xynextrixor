@@ -16,6 +16,9 @@
     </td>
   </tr>
 </table>
+<a href="https://app.buildsproof.dev/developers/anmolsingh" title="Verified by BuildsProof — Anmol Singh BuildsProof Developer Card (@anmolsingh1992 · anmolsingh)" target="_blank" rel="noopener noreferrer">
+  <img src="https://app.buildsproof.dev/api/users/card/anmolsingh.svg?colorSet=mint-emerald&layout=portrait-right&font=classic&pattern=waves&headline=Co-Founder+%26+CEO+at+BuildsProof&company=BuildsProof&location=&role=Verified+Builder&showScore=1&showSkills=1&showVerified=1" alt="Anmol Singh BuildsProof Developer Card (@anmolsingh1992 · anmolsingh)" width="520" />
+</a>
 
 <br />
 
