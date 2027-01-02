@@ -16,9 +16,7 @@
     </td>
   </tr>
 </table>
-<a href="https://app.buildsproof.dev/developers/anmolsingh" target="_blank" rel="noopener noreferrer">
-  <img src="https://app.buildsproof.dev/api/users/card/anmolsingh.svg?colorSet=mint-emerald&layout=portrait-right&font=classic&pattern=hex&headline=Co-Founder+%26+CEO+at+BuildsProof&company=BuildsProof&location=&role=Verified+Builder&showScore=1&showSkills=1&showVerified=1" alt="Anmol Singh — BuildsProof Card" width="520" />
-</a>
+
 <br />
 
 <table width="100%" border="6" bordercolor="#111111" cellpadding="14" bgcolor="#FFD400">
